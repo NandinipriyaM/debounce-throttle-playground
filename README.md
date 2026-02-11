@@ -206,16 +206,5 @@ This application features a **distinctive dark mode aesthetic** with:
 - Grid pattern background for depth
 - Custom-styled form controls
 
-## 📝 License
-
-This project is open source and available for educational purposes.
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!
-
-## 👨‍💻 Author
-
-Built as an educational tool for understanding performance optimization in modern web applications.
 
 ---
